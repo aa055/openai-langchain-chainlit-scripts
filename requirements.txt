@@ -1,0 +1,14 @@
+chainlit
+chromadb
+langchain
+langchain-community
+langchain-experimental
+langchain-ollama
+langchain-openai
+ollama
+openai
+pypdf
+youtube-search
+wikipedia
+ddgs
+arxiv
